@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margarys | Weather App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="user-tag">MARGARYS // STUDENT</div>
+
+    <div class="container d-flex flex-column align-items-center justify-content-center min-vh-100">
+        <h1 class="neon-title mb-4">SKYCAST NEON<span>_</span></h1>
+
+        <div class="search-box mb-4 w-100" style="max-width: 450px;">
+            <div class="input-group">
+                <input type="text" id="cityInput" class="form-control" placeholder="Buscar ciudad...">
+                <button class="btn btn-neon" type="button" id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="errorMsg" class="alert alert-danger d-none">Error: Ciudad no encontrada.</div>
+
+        <div id="weatherCard" class="weather-card d-none">
+            <button id="closeBtn" class="close-btn">&times;</button>
+            <div class="text-center mt-2">
+                <h2 id="cityName" class="city-name">CIUDAD</h2>
+                <div class="icon-container">
+                    <img id="weatherIcon" src="" alt="clima">
+                </div>
+                <h1 id="temp" class="temp-text">--°C</h1>
+                <p id="description" class="desc-text text-capitalize">---</p>
+            </div>
+
+            <div class="row info-grid mt-4">
+                <div class="col-6 text-center border-end border-info-subtle">
+                    <i class="fas fa-droplet text-info mb-1"></i>
+                    <p class="small mb-0">HUMEDAD</p>
+                    <h4 id="humidity">--%</h4>
+                </div>
+                <div class="col-6 text-center">
+                    <i class="fas fa-wind text-info mb-1"></i>
+                    <p class="small mb-0">VIENTO</p>
+                    <h4 id="wind">-- km/h</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
